@@ -3,7 +3,7 @@
 * Fixed an issue causing the crash reporter dialog to not show up (and no crash reports getting send)
 * Fixed an issue causing third-party apps using custom tabs to crash on startup (only affects users that have the reference browser setup as default browser).
 
-# 2018 - Week 1
+## 2018 - Week 1
 
 * Added `about:version` page (also linked from settings)
 * Added first-run notification linking to data policy
