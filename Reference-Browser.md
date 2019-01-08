@@ -1,1 +1,0 @@
-* [Changelog](https://github.com/mozilla-mobile/reference-browser/wiki/Changelog)
