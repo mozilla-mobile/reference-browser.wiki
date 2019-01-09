@@ -1,5 +1,6 @@
 ## 2018 - Week 2
 
+* Updated to Android Components [0.37.0](https://mozilla-mobile.github.io/android-components/changelog/#0370)
 * Fixed an issue causing the crash reporter dialog to not show up (and no crash reports getting send)
 * Fixed an issue causing third-party apps using custom tabs to crash on startup (only affects users that have the reference browser setup as default browser).
 
