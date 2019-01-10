@@ -1,6 +1,7 @@
 ## 2018 - Week 2
 
-* Updated GeckoView to 66.0.20190107093040
+* Updated GeckoView to 66.0.20190107093040.
+* Integrated [Glean](https://github.com/mozilla-mobile/android-components/tree/master/components/service/glean) telemetry library.
 * Updated to use Android Components 0.38.0-SNAPSHOT builds.
 * Updated to Android Components [0.37.0](https://mozilla-mobile.github.io/android-components/changelog/#0370)
 * Fixed an issue causing the crash reporter dialog to not show up (and no crash reports getting sent)
