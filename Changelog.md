@@ -1,5 +1,7 @@
 ## 2018 - Week 2
 
+* Updated GeckoView to 66.0.20190107093040
+* Updated to use Android Components 0.38.0-SNAPSHOT builds.
 * Updated to Android Components [0.37.0](https://mozilla-mobile.github.io/android-components/changelog/#0370)
 * Fixed an issue causing the crash reporter dialog to not show up (and no crash reports getting sent)
 * Fixed an issue causing some third-party apps using custom tabs to crash on startup (only affects users that have the reference browser setup as default browser).
