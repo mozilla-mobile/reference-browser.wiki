@@ -1,3 +1,6 @@
+## 2018 - Week 3
+* Updated GeckoView to 66.0.20190111093148.
+
 ## 2018 - Week 2
 
 * Updated GeckoView to 66.0.20190107093040.
