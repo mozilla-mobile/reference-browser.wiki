@@ -1,6 +1,6 @@
 ## 2019 - Week 3
-* Updated GeckoView to 66.0.20190111093148.
 * Updated to use Android Components 0.39.0-SNAPSHOT builds.
+* Updated GeckoView to 66.0.20190111093148.
 
 ## 2019 - Week 2
 
