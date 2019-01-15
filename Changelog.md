@@ -1,8 +1,8 @@
-## 2018 - Week 3
+## 2019 - Week 3
 * Updated GeckoView to 66.0.20190111093148.
 * Updated to use Android Components 0.39.0-SNAPSHOT builds.
 
-## 2018 - Week 2
+## 2019 - Week 2
 
 * Updated GeckoView to 66.0.20190107093040.
 * Integrated [Glean](https://github.com/mozilla-mobile/android-components/tree/master/components/service/glean) telemetry library.
@@ -11,7 +11,7 @@
 * Fixed an issue causing the crash reporter dialog to not show up (and no crash reports getting sent)
 * Fixed an issue causing some third-party apps using custom tabs to crash on startup (only affects users that have the reference browser setup as default browser).
 
-## 2018 - Week 1
+## 2019 - Week 1
 
 * Added `about:version` page (also linked from settings)
 * Added first-run notification linking to data policy
