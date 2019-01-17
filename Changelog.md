@@ -1,6 +1,7 @@
 ## 2019 - Week 3
 * Updated to use Android Components 0.39.0-SNAPSHOT builds.
 * Updated GeckoView to 66.0.20190111093148.
+* Enabled tracking protection by default and added new Privacy settings to enable/disable for session types
 
 ## 2019 - Week 2
 
