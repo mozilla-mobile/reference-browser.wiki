@@ -1,5 +1,6 @@
 ## 2019 - Week 4
 * Temporarily disabled telemetry via glean to avoid a startup crash on devices with accessibility services installed.
+* Updated GeckoView to 66.0.20190119095933.
 
 ## 2019 - Week 3
 * Enabled to ship ARM64 nightly builds.
