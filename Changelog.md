@@ -1,3 +1,6 @@
+## 2019 - Week 4
+* Temporarily disabled telemetry via glean to avoid a startup crash on devices with accessibility services installed.
+
 ## 2019 - Week 3
 * Enabled to ship ARM64 nightly builds.
 * Updated to use Android Components 0.39.0-SNAPSHOT builds.
