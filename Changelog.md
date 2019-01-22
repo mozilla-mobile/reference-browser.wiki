@@ -1,4 +1,8 @@
 ## 2019 - Week 4
+* Updated to use Android Components 0.40.0-SNAPSHOT builds.
+* Re-enable telemetry via glean.
+
+## 2019 - Week 4
 * Temporarily disabled telemetry via glean to avoid a startup crash on devices with accessibility services installed.
 * Updated GeckoView to 66.0.20190119095933.
 
