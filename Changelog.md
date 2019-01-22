@@ -1,4 +1,5 @@
 ## 2019 - Week 5
+* Updated GeckoView to 66.0.20190122094123.
 * Updated to use Android Components 0.40.0-SNAPSHOT builds.
 * Re-enable telemetry via glean.
 
