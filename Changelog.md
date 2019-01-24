@@ -4,6 +4,9 @@
 * Re-enable telemetry via glean.
 * Added support for awesome bar suggestions from the clipboard (if it contains a URL)
 * Updated GeckoView to 66.0.20190124104034.
+* Added GeckoView version to Sentry (via `geckoview` tag)
+* Made browser testable with Raptor/tp6
+* Added [picture-in-picture](https://developer.android.com/guide/topics/ui/picture-in-picture) support
 
 ## 2019 - Week 4
 * Temporarily disabled telemetry via glean to avoid a startup crash on devices with accessibility services installed.
