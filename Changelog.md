@@ -2,6 +2,8 @@
 * Updated GeckoView to 66.0.20190122094123.
 * Updated to use Android Components 0.40.0-SNAPSHOT builds.
 * Re-enable telemetry via glean.
+* Added support for awesome bar suggestions from the clipboard (if it contains a URL)
+* Updated GeckoView to 66.0.20190124104034.
 
 ## 2019 - Week 4
 * Temporarily disabled telemetry via glean to avoid a startup crash on devices with accessibility services installed.
