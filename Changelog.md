@@ -1,3 +1,6 @@
+## 2019 - Week 6
+* Fixed top view missing when exiting picture-in-picture mode.
+
 ## 2019 - Week 5
 * Updated GeckoView to 66.0.20190122094123.
 * Updated to use Android Components 0.40.0-SNAPSHOT builds.
