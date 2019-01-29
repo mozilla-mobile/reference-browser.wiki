@@ -1,5 +1,6 @@
 ## 2019 - Week 6
 * Fixed top view missing when exiting picture-in-picture mode.
+* Custom Tabs toolbar support
 
 ## 2019 - Week 5
 * Updated GeckoView to 66.0.20190122094123.
