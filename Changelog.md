@@ -5,6 +5,7 @@
 * Replaced FxA integration with a new FxaAccountManager.
 * Added an experimental SyncManager.
 * Integrated "Find in Page" functionality using `feature-findinpage` component.
+* Fixed share intent to show Reference Browser from other apps.
 
 ## 2019 - Week 5
 * Updated GeckoView to 66.0.20190122094123.
