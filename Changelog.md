@@ -1,7 +1,9 @@
 ## 2019 - Week 6
 * Fixed top view missing when exiting picture-in-picture mode.
-* Custom Tabs toolbar support
+* Custom Tabs toolbar support.
 * Updated to use Android Components 0.41.0-SNAPSHOT builds.
+* Replaced FxA integration with a new FxaAccountManager.
+* Added an experimental SyncManager.
 
 ## 2019 - Week 5
 * Updated GeckoView to 66.0.20190122094123.
