@@ -1,3 +1,6 @@
+## 2019 - Week 7
+* Fixed support for Downloads and Context Menus in Custom Tabs
+
 ## 2019 - Week 6
 * Fixed top view missing when exiting picture-in-picture mode. 🖼️
 * Custom Tabs toolbar support.
