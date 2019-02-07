@@ -2,6 +2,7 @@
 * Fixed support for Downloads and Context Menus in Custom Tabs
 * Updated GeckoView to 67.0.20190206095431
 * Updated to use Android Components 0.40.0-SNAPSHOT builds.
+* Fixed accessibility for Tabs Tray.
 
 ## 2019 - Week 6
 * Fixed top view missing when exiting picture-in-picture mode. 🖼️
