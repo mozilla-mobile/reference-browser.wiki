@@ -1,5 +1,6 @@
 ## 2019 - Week 8
 * Updated GeckoView to 67.0.20190212095015
+* Updated to use Android Components 0.43.0-SNAPSHOT builds.
 
 ## 2019 - Week 7
 * Fixed support for Downloads and Context Menus in Custom Tabs
