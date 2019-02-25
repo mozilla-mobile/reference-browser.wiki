@@ -1,10 +1,12 @@
+## 2019 - Week 9
+* Updated GeckoView to 67.0.20190225102402
+* Updated to use Android Components 0.44.0-SNAPSHOT builds.
+
 ## 2019 - Week 8
 * Fixed menu items not working in custom tabs
 * Even darker theme
 * No more "about:blank" default sessions
 * Integrated `feature-sitepermissions` component
-* Updated GeckoView to 67.0.20190225102402
-* Updated to use Android Components 0.44.0-SNAPSHOT builds.
 
 ## 2019 - Week 7
 * Updated GeckoView to 67.0.20190212095015
