@@ -1,3 +1,7 @@
+## 2019 - The week from the 18th to 22th of March.
+* Updated GeckoView to 67.0.20190316094726
+* Updated to use Android Components 0.48.0-SNAPSHOT builds.
+
 ## 2019 - The week from the 11th to 15th of March.
 * Adding thumbnails to tabs.
 
