@@ -1,5 +1,6 @@
 ## 2019 - Week 14
 * Updated GeckoView to 68.0.20190331090052
+* Added FxA pairing functionality
 
 ## 2019 - Week 13
 * Updated GeckoView to 68.0.20190329094433
