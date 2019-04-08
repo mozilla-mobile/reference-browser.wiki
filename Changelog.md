@@ -1,5 +1,5 @@
 ## 2019 - Week 15
-* FxA now uses the redirect URI as the final page after login (https://github.com/mozilla-mobile/reference-browser/pull/705)
+* FxA now uses the ![redirect URI as the final page after login](https://github.com/mozilla-mobile/reference-browser/pull/705)
 
 ## 2019 - Week 14
 * Updated GeckoView to 68.0.20190331090052
