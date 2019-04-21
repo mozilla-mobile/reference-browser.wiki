@@ -1,6 +1,11 @@
 ## 2019 - Week 17
 * Added support for swipe to delete tab from the Tabs Tray.
 
+## 2019 - Week 16
+* Updated to use Android Components 0.51.0-SNAPSHOT builds
+* Updated to use Application Services 0.25.2 builds
+* Update GeckoView to 68.0.20190414095735. 
+
 ## 2019 - Week 15
 * FxA now uses the [redirect URI as the final page after login](https://github.com/mozilla-mobile/reference-browser/pull/705)
 
