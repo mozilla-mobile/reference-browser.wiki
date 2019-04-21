@@ -1,3 +1,6 @@
+## 2019 - Week 17
+* Added support for swipe to delete tab.
+
 ## 2019 - Week 15
 * FxA now uses the [redirect URI as the final page after login](https://github.com/mozilla-mobile/reference-browser/pull/705)
 
