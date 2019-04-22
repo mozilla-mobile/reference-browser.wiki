@@ -1,5 +1,7 @@
 ## 2019 - Week 17
 * Added support for swipe to delete tab from the Tabs Tray.
+* Move tabs tray controls to the bottom of the screen.
+* Remove background from toolbar in Custom Tabs mode.
 
 ## 2019 - Week 16
 * Updated to use Android Components 0.51.0-SNAPSHOT builds
