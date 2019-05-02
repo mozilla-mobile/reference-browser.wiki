@@ -1,5 +1,7 @@
 ## 2019 - Week 18
 * Added reader view.
+* Updated to use Android Components 0.52.0-SNAPSHOT builds
+* Update GeckoView to 68.0.20190429095544.
 
 ## 2019 - Week 17
 * Added support for swipe to delete tab from the Tabs Tray.
