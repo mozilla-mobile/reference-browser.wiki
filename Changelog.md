@@ -1,3 +1,6 @@
+## 2019 - Week 18
+* Added reader view.
+
 ## 2019 - Week 17
 * Added support for swipe to delete tab from the Tabs Tray.
 * Move tabs tray controls to the bottom of the screen.
