@@ -1,4 +1,6 @@
 ## 2019 - Week 18
+* Enable Site permissions in Custom Tabs
+## 2019 - Week 18
 * Added reader view.
 * Updated to use Android Components 0.52.0-SNAPSHOT builds
 * Update GeckoView to 68.0.20190429095544.
