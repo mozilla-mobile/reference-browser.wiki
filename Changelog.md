@@ -1,3 +1,6 @@
+## 2019 - Week 20
+Updated to use Android Components 0.53.0-SNAPSHOT builds
+
 ## 2019 - Week 19
 * Enable Site permissions in Custom Tabs
 
