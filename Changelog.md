@@ -1,6 +1,7 @@
 ## 2019 - Week 22
 * Updated to use Android Components 0.55.0-SNAPSHOT builds.
 * Added GeckoView x86_64 ABI support.
+* Fixed missing About Page.
 
 ## 2019 - Week 21
 * Updated to use Android Components 0.54.0-SNAPSHOT builds.
