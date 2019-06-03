@@ -1,12 +1,19 @@
+## 2019 - Week 22
+* Updated to use Android Components 0.55.0-SNAPSHOT builds.
+* Added GeckoView x86_64 ABI support.
+
+## 2019 - Week 21
+* Updated to use Android Components 0.54.0-SNAPSHOT builds.
+
 ## 2019 - Week 20
-Updated to use Android Components 0.53.0-SNAPSHOT builds
+* Updated to use Android Components 0.53.0-SNAPSHOT builds.
 
 ## 2019 - Week 19
-* Enable Site permissions in Custom Tabs
+* Enable Site permissions in Custom Tabs.
 
 ## 2019 - Week 18
 * Added reader view.
-* Updated to use Android Components 0.52.0-SNAPSHOT builds
+* Updated to use Android Components 0.52.0-SNAPSHOT builds.
 * Update GeckoView to 68.0.20190429095544.
 
 ## 2019 - Week 17
