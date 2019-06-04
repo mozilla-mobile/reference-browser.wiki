@@ -1,3 +1,6 @@
+## 2019 - Week 23
+* Reference Browser is now automatically following the GeckoView Nightly version used by [Android Components](https://github.com/mozilla-mobile/android-components) - no manual update needed.
+
 ## 2019 - Week 22
 * Updated to use Android Components 0.55.0-SNAPSHOT builds.
 * Added GeckoView x86_64 ABI support.
