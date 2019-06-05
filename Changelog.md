@@ -2,6 +2,7 @@
 * Reference Browser is now automatically following the GeckoView Nightly version used by [Android Components](https://github.com/mozilla-mobile/android-components) - no manual update needed.
 * Fixed missing About Page.
 * Add Find In Page, Desktop Mode, and prompts feature to Custom Tabs
+* Removed Open-In options from Context Menu in Custom Tabs
 
 ## 2019 - Week 22
 * Updated to use Android Components 0.55.0-SNAPSHOT builds.
