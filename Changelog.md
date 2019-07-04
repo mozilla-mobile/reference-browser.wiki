@@ -1,3 +1,7 @@
+## 2019 - Week 27
+- Updated to use Android Components 3.0.0-SNAPSHOT builds.
+- Added option to switch from a custom tab to the browser.
+
 ## 2019 - Week 26
 * Updated to use Android Components 2.0.0-SNAPSHOT builds.
 
